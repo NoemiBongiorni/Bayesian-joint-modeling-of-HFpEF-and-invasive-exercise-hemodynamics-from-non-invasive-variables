@@ -1,0 +1,2 @@
+# Bayesian-joint-modeling-of-HFpEF-and-invasive-exercise-hemodynamics-from-non-invasive-variables
+Code for the MSc thesis (Politecnico di Milano): a Bayesian joint model in Stan that predicts HFpEF status and invasive exercise hemodynamics (PAWP, RAP, CO, PVR) from non-invasive clinical variables, with shrinkage priors and uncertainty quantification. R preprocessing, Stan models and diagnostics. No patient data included.
